@@ -1,0 +1,44 @@
+UNIVERSITY COURSE MANAGEMENT SYSTEM — EXPECTED OUTPUT
+=====================================================
+
+After running UniversityDB.sql successfully:
+
+Database: UniversityDB
+Tables created: 5
+  Departments
+  Students
+  Courses
+  Instructors
+  Enrollments
+
+Inserted records:
+  Departments   5
+  Students     12
+  Courses      10
+  Instructors   7
+  Enrollments  20
+  ----------------
+  Total        54
+
+Sample results from Output_Queries.sql
+--------------------------------------
+Maximum instructor salary:
+  Instructor: Carol Martinez
+  Salary:     95000.00
+
+Enrollment count by course:
+  101 Introduction to SQL       7
+  102 Data Structures           6
+  103 Discrete Mathematics      2
+  104 Linear Algebra            1
+  105 Calculus I                2
+  106 Calculus II               2
+  107 Probability Theory        1
+  108 Classical Mechanics       0
+  109 Digital Circuits          0
+  110 Marketing Fundamentals    0
+
+Important:
+The original creation/insertion script contains no SELECT statements.
+Therefore it creates and fills the database but does not display these
+table rows in the result grid. Run Output_Queries.sql to see them.
